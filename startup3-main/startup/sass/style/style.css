@@ -1,0 +1,280 @@
+* {
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+#explain{
+  display: flex;
+}
+header{
+  background-image: url(/photo/mac.jpg);
+  background-position: center;
+}
+
+
+.btotom {
+  border-radius: 0;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transition: 0.3s ease;
+}/*# sourceMappingURL=style.css.map */
+
+.header { 
+  display: flex; 
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-height: 500px;
+  background-position: center;
+}
+
+.header  {
+  max-width: 1150px;
+  left: 45px;
+}
+
+.header h1 {
+  font-size: 64px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #b93636;
+  line-height: 0.9;
+}
+
+.header .pg {
+  font-size: 17px;
+  color: rgba(187, 15, 15, 0.95);
+}
+
+
+.header .btotom 
+.cta {
+  border-radius: 0;
+  border: none;
+  transition: all 0.2s ease;
+  background: rgba(225, 217, 217, 0.601);
+  color: #000;
+  padding: 20px 27px;
+}
+.header .btotom:hover,
+.header .cta:hover {
+  background: rgba(255, 255, 255, 0.75);
+  border-color: rgba(255, 255, 255, 0.95);
+  color: #000;
+}
+
+
+.header  .navnar-btn{
+  position: absolute;
+  left: 12px;
+  bottom: 42px;
+  color: rgba(255, 255, 255, 0.9);
+}
+.header .navnar-btn i {
+    opacity: 0.9;
+  margin-right: 4px;
+  font-size: 17px;
+
+}
+#explain{ 
+   text-align: center;
+  padding: 160px 50px;
+  background: #fffefe;
+}
+#explain h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  line-height: 50px;
+  
+}
+#explain .icon-eplain  {
+  font-size: 64px;
+  color: #000000;
+  margin-bottom: 15px;
+}
+#explain .row .col-3 p {
+  font-size: 18px;
+  color: #000000;
+}
+@media (max-width: 765px) {
+  #explain {
+    padding: 50px 80px;
+  }
+}
+#the-team {
+  padding: 32px 16px;
+}
+#the-team h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  line-height: 43px;
+}
+#the-team p.explain-t{
+  font-size: 18px;
+} 
+#the-team .section {
+  border: 1px solid #ffffff;
+  border-radius: 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#the-team .section .section-photo {
+  width: 100%;
+  height: 1000px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 0;
+}
+#the-team .section .sction-base{
+  padding: 15px;
+}
+
+
+#the-work p.explain-t  {
+  font-size: 18px;
+}
+#the-team .section .sction-base h5 {
+  margin-bottom: 10px;
+}
+#the-team .section .sction-base p {
+  font-size: 18px;
+}
+#the-team .team-btn {
+  border-radius: 0 ;
+  background-color: #f1f1f1 ;
+  color: #fff ;
+  transition: 03s;
+  font-size: px;
+}
+#the-team .team-btn:hover {
+  background-color: #006f63 ;
+}
+.section-title{
+  font-size: 24px;
+}
+.text-p{
+  color: #7b7979;
+}
+
+#num-con {
+  background: #7b7979;
+}
+
+span.num {
+  font-size: 37.5px;
+ 
+}
+nav.num-des{
+  font-size: 16px;
+}
+
+#the-work {
+  padding: 140px 45px;
+  text-align: center;
+ 
+}
+
+#the-work h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  line-height: 48px;
+  padding-top: 20px;
+}
+
+#the-work .hover-opy {
+  transition: opacity 0.1s;
+}
+#the-work .hover-opy:hover {
+  opacity:0.5;
+}
+.hover-opy{
+justify-content: left;
+margin-top: auto;
+
+  padding: 10px;
+}
+
+#box {
+  padding: 140px 16px;
+  text-align: center;
+  background: #828181;
+}
+
+
+#box .box-card {
+  background: #7e5353;
+  border: none;
+  box-shadow: 0 5px 15px rgba(255, 252, 252, 0.1);
+  font-size: 18px;
+}
+
+#box .box-card .box-titel  {
+  font-size: 20px;
+}
+#box .box-card .boxs  {
+  font-size: 25px;
+  
+}
+#box .box-card:hover {
+  
+  box-shadow: 0 15px 10px rgba(5, 5, 5, 0.25);
+}
+#box .box-card .cta {
+  background: #000000;
+  width: 100%;
+  font-size: 12px;
+  color: #fff;
+}
+#box .box-red {
+  margin-top: -15px;
+  margin-bottom: -15px;
+  background-color: #F44336;
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 765px) {
+  .header h1 {
+    font-size: 1.8px;
+  }
+  header.header .pg {
+    font-size: 1rem;
+    margin-top: 1rem;
+  }
+  header.header .btotom {
+    width: 80%;
+  }
+}
+@media (max-width: 765px) {
+  #the-team {
+    padding: 50px 110px;
+  }
+}
+
+@media (max-width: 765px) {
+  #the-work .col-3 {
+    max-width: 50%;
+    
+  }
+}

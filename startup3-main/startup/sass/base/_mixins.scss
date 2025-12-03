@@ -1,0 +1,12 @@
+@use './variable' as *;
+@mixin transition($property, $time: 0.3s) {
+    transition: $property $time ease;
+}
+@mixin style {
+  position: absolute ;
+  width: 1px ;
+  height: 1px ;
+  padding: 0 ;
+  margin: 1px ;
+  border: 0 ;
+}

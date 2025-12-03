@@ -1,0 +1,20 @@
+$theme: light;
+$font-family: 'Raleway';
+
+$light-theme: (
+  color-bg-dark: #0a0a0a,
+  color-bg-light: #ffffff,
+  color-primary: #7d0d05,
+  color-text-dark: #000000,
+  color-text-light: #ffffff,
+  color-border: #b6b6b6,
+);
+
+$dark-theme: (
+  color-bg-dark: #000000,
+  color-bg-light: #ffffff,
+  color-primary: #74110a,
+  color-text-dark: #030303,
+  color-text-light: #e0e0e0,
+  color-border: #c5c5c5,
+);

@@ -1,0 +1,27 @@
+@use 'variable' as *;
+
+* {
+  box-sizing: border-box;
+
+}
+
+img { 
+  display: block;
+  max-width: 100%;
+  height: auto;
+ 
+}
+a {
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: none;
+}
+.btotom{
+  border-radius: 0 ;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transition: 0.3s ease;
+}
